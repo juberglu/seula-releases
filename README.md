@@ -31,6 +31,8 @@ and choose the keepers. It is not a photo editor and not a library manager.
 
 - Opens a folder straight from disk. No import, no catalog, no library to
   maintain. RAW+JPEG and RAW+HEIF pairs read as one photo.
+- Copies new photos and videos from a USB-connected camera straight into a
+  folder.
 - Groups a burst into a single stack from capture time and image content, and
   steps through the folder's stacks one at a time so the rejects can be marked
   in one undoable action.
