@@ -57,7 +57,7 @@ scoring: the work happens on your Mac.
 Each release includes a `Seula-<version>.sha256` file:
 
 ```sh
-shasum -a 256 -c Seula-1.4.0.sha256
+shasum -a 256 -c Seula-1.4.1.sha256
 ```
 
 You can also check the signature and notarization of the mounted app:
